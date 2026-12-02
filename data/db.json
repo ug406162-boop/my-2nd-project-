@@ -1,0 +1,564 @@
+{
+  "users": [
+    {
+      "id": "usr-1791175339570-shsnra",
+      "name": "usman gujjar",
+      "email": "ug404162@gmail.com",
+      "password": "TIBBIGHOSE",
+      "role": "candidate",
+      "gender": "Male",
+      "company": "",
+      "createdAt": "2026-10-05T04:42:19.570Z"
+    },
+    {
+      "id": "usr-1791349470720-ofreyo",
+      "name": "usman",
+      "email": "ug404162@gmail.com",
+      "password": "TIBBIGHOSE",
+      "role": "employer",
+      "gender": "",
+      "company": "hh",
+      "createdAt": "2026-10-07T05:04:30.720Z"
+    },
+    {
+      "id": "usr-1791892065979-x0py4x",
+      "name": "Acme HR",
+      "email": "hr@acme.com",
+      "password": "password123",
+      "role": "employer",
+      "gender": "",
+      "company": "Acme Corp",
+      "createdAt": "2026-10-13T11:47:45.979Z"
+    },
+    {
+      "id": "usr-1791892085851-zli7uw",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@example.com",
+      "password": "password123",
+      "role": "candidate",
+      "gender": "Female",
+      "company": "",
+      "createdAt": "2026-10-13T11:48:05.851Z"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "job-1791176243659-faizd",
+      "title": "Senior Cloud Systems Engineer",
+      "company": "Apex Cloud Corp",
+      "department": "Platform Engineering",
+      "location": "San Francisco, CA (Hybrid)",
+      "type": "Full-time",
+      "workplaceType": "Hybrid",
+      "experienceLevel": "Mid-Level",
+      "salaryRange": "$150,000 - $185,000",
+      "requiredSkills": [
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "preferredSkills": [
+        "Terraform",
+        "PostgreSQL"
+      ],
+      "description": "Design and scale mission-critical cloud infrastructure.",
+      "postedAt": "Just now",
+      "status": "active",
+      "applicantCount": 6,
+      "employerId": "system",
+      "createdAt": "2026-10-05T04:57:23.659Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "app-1791892095778-c2e4m",
+      "jobId": "job-1791176243659-faizd",
+      "candidateId": "usr-1791892085851-zli7uw",
+      "candidateName": "Sarah Connor",
+      "candidateEmail": "sarah.connor@example.com",
+      "candidateAvatar": "",
+      "candidateTitle": "Technical Candidate",
+      "jobTitle": "Senior Cloud Systems Engineer",
+      "company": "Apex Cloud Corp",
+      "uploadedFileName": "Sarah_Connor_Resume.pdf",
+      "appliedAt": "Just now",
+      "status": "APPLIED",
+      "matchPercentage": 58,
+      "matchingSkills": [
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "missingSkills": [
+        "Go"
+      ],
+      "experienceMatch": "No documented commercial work experience found on verified CV (Student/Fresher profile).",
+      "educationMatch": "Candidate completed B.Tech in Computer Engineering at State University, matching technical field requirements.",
+      "projectRelevance": "Candidate completed 'Cloud Pipeline' utilizing relevant technologies (Kubernetes, Docker), directly validating job requirements.",
+      "whyYouMatch": "Matches 3 of 4 required qualifications (Kubernetes, Docker, AWS). Candidate completed B.Tech in Computer Engineering at State University, matching technical field requirements. Candidate completed 'Cloud Pipeline' utilizing relevant technologies (Kubernetes, Docker), directly validating job requirements.",
+      "areasToImprove": "Develop competency in Go to increase compatibility with this requisition.",
+      "matchRationale": "Sarah Connor matches 3 of 4 required skills (Kubernetes, Docker, AWS). No documented commercial work experience found on verified CV (Student/Fresher profile). Candidate completed B.Tech in Computer Engineering at State University, matching technical field requirements.",
+      "cvAnalysis": null,
+      "candidateProfileSnapshot": {
+        "id": "usr-1791892085851-zli7uw",
+        "name": "Sarah Connor",
+        "email": "sarah.connor@example.com",
+        "skills": [
+          "Python",
+          "Kubernetes",
+          "Docker",
+          "AWS"
+        ],
+        "education": [
+          {
+            "degree": "B.Tech in Computer Engineering",
+            "institution": "State University",
+            "year": "2023"
+          }
+        ],
+        "projects": [
+          {
+            "title": "Cloud Pipeline",
+            "tech": [
+              "Kubernetes",
+              "Docker"
+            ]
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-10-13T11:48:15.778Z"
+    },
+    {
+      "id": "app-1791892042639-6nsy1",
+      "jobId": "job-1791176243659-faizd",
+      "candidateId": "emp-test",
+      "candidateName": "Employer User",
+      "candidateEmail": "hiring@company.com",
+      "candidateAvatar": "",
+      "candidateTitle": "Technical Candidate",
+      "jobTitle": "Senior Cloud Systems Engineer",
+      "company": "Apex Cloud Corp",
+      "uploadedFileName": "Uploaded_CV.pdf",
+      "appliedAt": "Just now",
+      "status": "APPLIED",
+      "matchPercentage": 2,
+      "matchingSkills": [],
+      "missingSkills": [
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "experienceMatch": "No documented commercial work experience found on verified CV (Student/Fresher profile).",
+      "educationMatch": "No academic degree or formal education listed in CV.",
+      "projectRelevance": "No individual technical projects listed.",
+      "whyYouMatch": "Candidate profile reviewed against Senior Cloud Systems Engineer. No academic degree or formal education listed in CV.",
+      "areasToImprove": "Develop competency in Go, Kubernetes, Docker, AWS to increase compatibility with this requisition.",
+      "matchRationale": "Employer User matches 0 of 4 required skills (none). No documented commercial work experience found on verified CV (Student/Fresher profile). No academic degree or formal education listed in CV.",
+      "cvAnalysis": null,
+      "candidateProfileSnapshot": {
+        "id": "emp-test",
+        "name": "Employer User",
+        "email": "hiring@company.com",
+        "skills": [
+          "Management"
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-10-13T11:47:22.639Z"
+    },
+    {
+      "id": "app-1791892019063-h5qur",
+      "jobId": "job-1791176243659-faizd",
+      "candidateId": "cand-test-1",
+      "candidateName": "Alex Morgan",
+      "candidateEmail": "alex.morgan@example.com",
+      "candidateAvatar": "",
+      "candidateTitle": "Technical Candidate",
+      "jobTitle": "Senior Cloud Systems Engineer",
+      "company": "Apex Cloud Corp",
+      "uploadedFileName": "Alex_Morgan_Student_CV.txt",
+      "appliedAt": "Just now",
+      "status": "APPLIED",
+      "matchPercentage": 21,
+      "matchingSkills": [],
+      "missingSkills": [
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "experienceMatch": "No documented commercial work experience found on verified CV (Student/Fresher profile).",
+      "educationMatch": "Candidate completed Bachelor of Science in Computer Science at University of Technology, matching technical field requirements.",
+      "projectRelevance": "Candidate has 1 project(s) documented (Web App).",
+      "whyYouMatch": "Candidate profile reviewed against Senior Cloud Systems Engineer. Candidate completed Bachelor of Science in Computer Science at University of Technology, matching technical field requirements.",
+      "areasToImprove": "Develop competency in Go, Kubernetes, Docker, AWS to increase compatibility with this requisition.",
+      "matchRationale": "Alex Morgan matches 0 of 4 required skills (none). No documented commercial work experience found on verified CV (Student/Fresher profile). Candidate completed Bachelor of Science in Computer Science at University of Technology, matching technical field requirements.",
+      "cvAnalysis": null,
+      "candidateProfileSnapshot": {
+        "id": "cand-test-1",
+        "name": "Alex Morgan",
+        "email": "alex.morgan@example.com",
+        "skills": [
+          "JavaScript",
+          "Python",
+          "React",
+          "Node.js",
+          "PostgreSQL",
+          "Git"
+        ],
+        "education": [
+          {
+            "degree": "Bachelor of Science in Computer Science",
+            "institution": "University of Technology",
+            "year": "2024"
+          }
+        ],
+        "projects": [
+          {
+            "title": "Web App",
+            "tech": [
+              "React",
+              "PostgreSQL"
+            ]
+          }
+        ]
+      },
+      "notes": "",
+      "createdAt": "2026-10-13T11:46:59.063Z"
+    },
+    {
+      "id": "app-1791351214694-uqddz",
+      "jobId": "job-1791176243659-faizd",
+      "candidateId": "cand-test-1791351214692",
+      "candidateName": "Alex Rivera",
+      "candidateEmail": "alex.rivera@university.edu",
+      "candidateAvatar": "",
+      "candidateTitle": "Computer Science Graduate",
+      "jobTitle": "Senior Cloud Systems Engineer",
+      "company": "Apex Cloud Corp",
+      "uploadedFileName": "Alex_Rivera_Student_Resume.txt",
+      "appliedAt": "Just now",
+      "status": "APPLIED",
+      "matchPercentage": 45,
+      "matchingSkills": [
+        "Go",
+        "Docker"
+      ],
+      "missingSkills": [
+        "Kubernetes",
+        "AWS"
+      ],
+      "experienceMatch": "No documented commercial work experience found on verified CV.",
+      "educationMatch": "Candidate completed Bachelor of Science in Computer Science at University / Higher Education Institution, matching technical field requirements.",
+      "projectRelevance": "Candidate has 5 project(s) documented (Developed responsive web application using React, Node.js, and PostgreSQL for campus club organizers., Implemented user authentication, event registration, and automated email confirmation notifications., Distributed Task Queue, Built lightweight asynchronous worker queue in TypeScript utilizing Redis pub/sub., Designed RESTful API endpoints for job submission, monitoring, and error retry logic.).",
+      "whyYouMatch": "Matches 2 of 4 required qualifications (Go, Docker). Candidate completed Bachelor of Science in Computer Science at University / Higher Education Institution, matching technical field requirements. Candidate has 5 project(s) documented (Developed responsive web application using React, Node.js, and PostgreSQL for campus club organizers., Implemented user authentication, event registration, and automated email confirmation notifications., Distributed Task Queue, Built lightweight asynchronous worker queue in TypeScript utilizing Redis pub/sub., Designed RESTful API endpoints for job submission, monitoring, and error retry logic.).",
+      "areasToImprove": "Develop competency in Kubernetes, AWS to increase compatibility with this requisition.",
+      "matchRationale": "Alex Rivera matches 2 of 4 required skills (Go, Docker). No documented commercial work experience found on verified CV. Candidate completed Bachelor of Science in Computer Science at University / Higher Education Institution, matching technical field requirements.",
+      "cvAnalysis": {
+        "atsScore": 95,
+        "summary": "Extracted 16 verified skills, 1 academic credential(s), and 5 project(s) from document \"Alex_Rivera_Student_Resume.txt\".",
+        "strengths": [
+          "Verified skills: JavaScript, TypeScript, Python, SQL, React, Node.js",
+          "Academic credentials: Bachelor of Science in Computer Science",
+          "Documented 5 academic/software project(s)"
+        ],
+        "weaknesses": [
+          "No commercial work experience records documented (Fresher/Student profile)"
+        ],
+        "missingKeywords": [
+          "System Design",
+          "CI/CD Pipelines",
+          "Automated Testing"
+        ],
+        "improvementTips": [
+          "Include metrics or outcomes (e.g. performance, user adoption) in project descriptions.",
+          "Ensure technical tools and frameworks are grouped clearly by category."
+        ],
+        "analyzedAt": "2026-10-07T05:33:34.684Z"
+      },
+      "candidateProfileSnapshot": {
+        "name": "Alex Rivera",
+        "email": "alex.rivera@university.edu",
+        "phone": "",
+        "location": "",
+        "title": "Computer Science Graduate",
+        "bio": "Passionate computer science undergraduate looking for junior / entry-level software engineering opportunities.",
+        "skills": [
+          "JavaScript",
+          "TypeScript",
+          "Python",
+          "SQL",
+          "React",
+          "Node.js",
+          "Express",
+          "CSS",
+          "Tailwind",
+          "Tailwind CSS",
+          "PostgreSQL",
+          "MongoDB",
+          "Redis",
+          "Docker",
+          "Git",
+          "GitHub"
+        ],
+        "experience": [],
+        "education": [
+          {
+            "id": "edu-1791351214678-0",
+            "degree": "Bachelor of Science in Computer Science",
+            "institution": "University / Higher Education Institution",
+            "year": "2026"
+          }
+        ],
+        "projects": [
+          {
+            "id": "proj-1791351214679-0",
+            "title": "Developed responsive web application using React, Node.js, and PostgreSQL for campus club organizers.",
+            "description": "",
+            "tech": []
+          },
+          {
+            "id": "proj-1791351214679-1",
+            "title": "Implemented user authentication, event registration, and automated email confirmation notifications.",
+            "description": "",
+            "tech": []
+          },
+          {
+            "id": "proj-1791351214679-2",
+            "title": "Distributed Task Queue",
+            "description": "",
+            "tech": []
+          },
+          {
+            "id": "proj-1791351214679-3",
+            "title": "Built lightweight asynchronous worker queue in TypeScript utilizing Redis pub/sub.",
+            "description": "",
+            "tech": []
+          },
+          {
+            "id": "proj-1791351214679-4",
+            "title": "Designed RESTful API endpoints for job submission, monitoring, and error retry logic.",
+            "description": "SUMMARY & CAREER OBJECTIVE Passionate computer science undergraduate looking for junior / entry-level software engineering opportunities.",
+            "tech": []
+          }
+        ],
+        "uploadedFileName": "Alex_Rivera_Student_Resume.txt",
+        "uploadedAt": "2026-10-07T05:33:34.684Z"
+      },
+      "notes": "",
+      "createdAt": "2026-10-07T05:33:34.694Z"
+    },
+    {
+      "id": "app-1791351164479-hrpdl",
+      "jobId": "job-1791176243659-faizd",
+      "candidateId": "cand-test-1791351164475",
+      "candidateName": "Candidate",
+      "candidateEmail": "",
+      "candidateAvatar": "",
+      "candidateTitle": "Technical Candidate",
+      "jobTitle": "Senior Cloud Systems Engineer",
+      "company": "Apex Cloud Corp",
+      "uploadedFileName": "Alex_Rivera_Student_Resume.txt",
+      "appliedAt": "Just now",
+      "status": "APPLIED",
+      "matchPercentage": 2,
+      "matchingSkills": [],
+      "missingSkills": [
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "experienceMatch": "No documented commercial work experience found on verified CV.",
+      "educationMatch": "No academic degree or formal education listed in CV.",
+      "projectRelevance": "No individual technical projects listed.",
+      "whyYouMatch": "Candidate profile reviewed against Senior Cloud Systems Engineer. No academic degree or formal education listed in CV.",
+      "areasToImprove": "Develop competency in Go, Kubernetes, Docker, AWS to increase compatibility with this requisition.",
+      "matchRationale": "Candidate matches 0 of 4 required skills (none). No documented commercial work experience found on verified CV. No academic degree or formal education listed in CV.",
+      "cvAnalysis": null,
+      "candidateProfileSnapshot": {
+        "name": "Candidate",
+        "email": ""
+      },
+      "notes": "",
+      "createdAt": "2026-10-07T05:32:44.479Z"
+    },
+    {
+      "id": "app-1791349590925-z1stf",
+      "jobId": "job-1791176243659-faizd",
+      "candidateId": "usr-1791175339570-shsnra",
+      "candidateName": "usman gujjar",
+      "candidateEmail": "ug404162@gmail.com",
+      "candidateAvatar": "",
+      "candidateTitle": "Technical Professional",
+      "jobTitle": "Senior Cloud Systems Engineer",
+      "company": "Apex Cloud Corp",
+      "appliedAt": "Just now",
+      "status": "Applied",
+      "matchPercentage": 2,
+      "matchingSkills": [],
+      "missingSkills": [
+        "Go",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "experienceMatch": "No documented commercial work experience found on verified CV.",
+      "educationMatch": "No academic degree or formal education listed in CV.",
+      "projectRelevance": "No individual technical projects listed.",
+      "matchRationale": "usman gujjar matches 0 of 4 required skills (none). No documented commercial work experience found on verified CV. No academic degree or formal education listed in CV.",
+      "candidateProfileSnapshot": {
+        "id": "usr-1791175339570-shsnra",
+        "name": "usman gujjar",
+        "email": "ug404162@gmail.com",
+        "phone": "",
+        "location": "",
+        "gender": "Male",
+        "title": "",
+        "avatar": "",
+        "bio": "",
+        "skills": [],
+        "experience": [],
+        "education": [],
+        "projects": [],
+        "cvAnalysis": null,
+        "uploadedFileName": null,
+        "uploadedAt": null
+      },
+      "notes": "",
+      "createdAt": "2026-10-07T05:06:30.925Z"
+    }
+  ],
+  "candidateProfiles": {
+    "usr-1791175339570-shsnra": {
+      "id": "usr-1791175339570-shsnra",
+      "name": "usman gujjar",
+      "email": "ug404162@gmail.com",
+      "phone": "",
+      "location": "",
+      "gender": "Male",
+      "title": "",
+      "avatar": "",
+      "bio": "",
+      "skills": [],
+      "experience": [],
+      "education": [],
+      "projects": [],
+      "cvAnalysis": null,
+      "uploadedFileName": null,
+      "uploadedAt": null
+    },
+    "cand-test-1": {
+      "id": "cand-test-1",
+      "name": "Alex Morgan",
+      "email": "alex.morgan@example.com",
+      "skills": [
+        "JavaScript",
+        "Python",
+        "React",
+        "Node.js",
+        "PostgreSQL",
+        "Git"
+      ],
+      "education": [
+        {
+          "degree": "Bachelor of Science in Computer Science",
+          "institution": "University of Technology",
+          "year": "2024"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Web App",
+          "tech": [
+            "React",
+            "PostgreSQL"
+          ]
+        }
+      ],
+      "uploadedFileName": "Alex_Morgan_Student_CV.txt",
+      "cvAnalysis": null,
+      "updatedAt": "2026-10-13T11:46:59.063Z"
+    },
+    "emp-test": {
+      "id": "emp-test",
+      "name": "Employer User",
+      "email": "hiring@company.com",
+      "skills": [
+        "Management"
+      ],
+      "uploadedFileName": "Uploaded_CV.pdf",
+      "cvAnalysis": null,
+      "updatedAt": "2026-10-13T11:47:22.638Z"
+    },
+    "usr-1791892085851-zli7uw": {
+      "id": "usr-1791892085851-zli7uw",
+      "name": "Sarah Connor",
+      "email": "sarah.connor@example.com",
+      "phone": "",
+      "location": "",
+      "gender": "Female",
+      "title": "",
+      "avatar": "",
+      "bio": "",
+      "skills": [
+        "Python",
+        "Kubernetes",
+        "Docker",
+        "AWS"
+      ],
+      "experience": [],
+      "education": [
+        {
+          "degree": "B.Tech in Computer Engineering",
+          "institution": "State University",
+          "year": "2023"
+        }
+      ],
+      "projects": [
+        {
+          "title": "Cloud Pipeline",
+          "tech": [
+            "Kubernetes",
+            "Docker"
+          ]
+        }
+      ],
+      "cvAnalysis": null,
+      "uploadedFileName": "Sarah_Connor_Resume.pdf",
+      "uploadedAt": null,
+      "updatedAt": "2026-10-13T11:48:15.778Z"
+    }
+  },
+  "employerProfiles": {
+    "usr-1791349470720-ofreyo": {
+      "id": "usr-1791349470720-ofreyo",
+      "name": "usman",
+      "company": "hh",
+      "title": "Hiring Manager",
+      "email": "ug404162@gmail.com",
+      "location": "",
+      "website": "",
+      "about": "",
+      "avatar": "",
+      "industry": "",
+      "size": ""
+    },
+    "usr-1791892065979-x0py4x": {
+      "id": "usr-1791892065979-x0py4x",
+      "name": "Acme HR",
+      "company": "Acme Corp",
+      "title": "Hiring Manager",
+      "email": "hr@acme.com",
+      "location": "",
+      "website": "",
+      "about": "",
+      "avatar": "",
+      "industry": "",
+      "size": ""
+    }
+  }
+}

@@ -1,0 +1,316 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: 'Newsreader', Georgia, Cambria, 'Times New Roman', Times, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  
+  --color-ivory: #F6F2E9;
+  --color-navy: #243247;
+  --color-navy-hover: #192434;
+  --color-burgundy: #783B46;
+  --color-burgundy-hover: #622e37;
+  --color-gold: #B59A63;
+  --color-gold-hover: #9c8452;
+  --color-beige: #E8E0D2;
+  --color-charcoal: #292929;
+}
+
+:root {
+  --color-background: #F6F2E9;
+  --color-primary: #243247;
+  --color-primary-hover: #192434;
+  --color-accent: #783B46;
+  --color-accent-hover: #622e37;
+  --color-gold: #B59A63;
+  --color-gold-hover: #9c8452;
+  --color-surface-beige: #E8E0D2;
+  --color-surface-white: #FFFFFF;
+  --color-text: #292929;
+  --color-text-muted: #5E5B54;
+  --color-border: #E8E0D2;
+  --color-border-dark: #D4CAB8;
+}
+
+@layer base {
+  html, body {
+    overflow-x: hidden;
+    width: 100%;
+    max-width: 100%;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    color: #292929;
+    background-color: #F6F2E9;
+    font-size: 13.5px;
+    letter-spacing: -0.01em;
+  }
+  
+  h1, h2, h3, .font-serif {
+    font-family: 'Newsreader', Georgia, Cambria, 'Times New Roman', serif;
+    letter-spacing: -0.015em;
+  }
+  
+  .font-mono, .tabular-nums {
+    font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle classic recruitment SaaS scrollbar using design tokens */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F6F2E9;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8E0D2;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4CAB8;
+}
+
+/* Premium Dashboard Card & Elevation Styles */
+.dashboard-card {
+  background-color: #FFFFFF;
+  border: 1px solid #E8E0D2;
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(36, 50, 71, 0.06);
+  transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.2s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.2s ease;
+}
+
+.dashboard-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(36, 50, 71, 0.12);
+  border-color: #B59A63;
+}
+
+/* ======================================================== */
+/* Premium Raised 3D 'View Details' Pill Button CTA         */
+/* ======================================================== */
+.btn-view-details {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #111111;
+  color: #FFFFFF;
+  border-radius: 9999px;
+  padding: 13px 24px;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  border: 1px solid rgba(181, 154, 99, 0.75);
+  box-shadow:
+    0 4px 14px rgba(17, 17, 17, 0.3),
+    0 1px 3px rgba(181, 154, 99, 0.2),
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.15);
+  cursor: pointer;
+  transform: translateY(0);
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  user-select: none;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.btn-view-details:hover {
+  transform: translateY(-3.5px);
+  background-color: #0A0A0A;
+  border-color: #B59A63;
+  box-shadow:
+    0 10px 24px rgba(17, 17, 17, 0.42),
+    0 0 16px rgba(181, 154, 99, 0.45),
+    0 2px 6px rgba(181, 154, 99, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.2);
+}
+
+.btn-view-details:active {
+  transform: translateY(0.5px) scale(0.985);
+  box-shadow:
+    0 2px 6px rgba(17, 17, 17, 0.25),
+    0 0 8px rgba(181, 154, 99, 0.2),
+    inset 0 2px 4px rgba(0, 0, 0, 0.4);
+}
+
+.btn-view-details .btn-view-details-arrow {
+  display: inline-block;
+  color: #FFFFFF;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-view-details:hover .btn-view-details-arrow {
+  transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-view-details,
+  .btn-view-details .btn-view-details-arrow {
+    transition: none !important;
+    transform: none !important;
+  }
+  .btn-view-details:hover {
+    transform: none !important;
+  }
+}
+
+/* ======================================================== */
+/* Premium Raised 3D 'Back' Pill Button                     */
+/* Pure black #000000, white text, muted gold border #B59A63, */
+/* 3D elevation lift on hover, tactile press on click       */
+/* ======================================================== */
+.btn-back {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #000000;
+  color: #FFFFFF;
+  border-radius: 9999px;
+  padding: 11px 22px;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  border: 1px solid rgba(181, 154, 99, 0.85);
+  box-shadow:
+    0 5px 12px rgba(0, 0, 0, 0.25),
+    0 1px 3px rgba(181, 154, 99, 0.2),
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.18);
+  cursor: pointer;
+  transform: translateY(0);
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  user-select: none;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.btn-back:hover {
+  transform: translateY(-3px);
+  border-color: #B59A63;
+  box-shadow:
+    0 10px 22px rgba(0, 0, 0, 0.38),
+    0 0 14px rgba(181, 154, 99, 0.42),
+    0 2px 5px rgba(181, 154, 99, 0.22),
+    inset 0 1px 1px rgba(255, 255, 255, 0.22);
+}
+
+.btn-back:active {
+  transform: translateY(1px);
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.22),
+    0 0 8px rgba(181, 154, 99, 0.2),
+    inset 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.btn-back .btn-back-arrow {
+  display: inline-block;
+  color: #FFFFFF;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.btn-back:hover .btn-back-arrow {
+  transform: translateX(-3px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-back,
+  .btn-back .btn-back-arrow {
+    transition: none !important;
+    transform: none !important;
+  }
+  .btn-back:hover {
+    transform: none !important;
+  }
+}
+
+/* ======================================================== */
+/* Premium Raised 3D 'Submit Application' Button            */
+/* Near-black #111111, white text, muted gold border #B59A63, */
+/* 12-16px rounded corners, 3D elevation lift, tactile press  */
+/* ======================================================== */
+.btn-submit-application {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background-color: #111111;
+  color: #FFFFFF;
+  border-radius: 14px;
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 0.8125rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  border: 1px solid rgba(181, 154, 99, 0.85);
+  box-shadow:
+    0 6px 14px rgba(0, 0, 0, 0.22),
+    0 1px 3px rgba(181, 154, 99, 0.2),
+    inset 0 1px 0.5px rgba(255, 255, 255, 0.18);
+  cursor: pointer;
+  transform: translateY(0);
+  transition:
+    transform 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 220ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 220ms cubic-bezier(0.16, 1, 0.3, 1);
+  user-select: none;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.btn-submit-application:hover:not(:disabled) {
+  transform: translateY(-3px);
+  background-color: #0A0A0A;
+  border-color: #B59A63;
+  box-shadow:
+    0 12px 24px rgba(0, 0, 0, 0.35),
+    0 0 16px rgba(181, 154, 99, 0.45),
+    0 2px 6px rgba(181, 154, 99, 0.25),
+    inset 0 1px 1px rgba(255, 255, 255, 0.22);
+}
+
+.btn-submit-application:hover:not(:disabled) .btn-submit-arrow {
+  transform: translateX(3px);
+}
+
+.btn-submit-application:active:not(:disabled) {
+  transform: translateY(1px);
+  box-shadow:
+    0 2px 6px rgba(0, 0, 0, 0.22),
+    0 0 8px rgba(181, 154, 99, 0.2),
+    inset 0 2px 4px rgba(0, 0, 0, 0.5);
+}
+
+.btn-submit-application:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  border-color: rgba(181, 154, 99, 0.4);
+}
+
+.btn-submit-application .btn-submit-arrow {
+  display: inline-block;
+  color: #FFFFFF;
+  transition: transform 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-submit-application,
+  .btn-submit-application .btn-submit-arrow {
+    transition: none !important;
+    transform: none !important;
+  }
+  .btn-submit-application:hover:not(:disabled) {
+    transform: none !important;
+  }
+}
+

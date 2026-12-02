@@ -1,0 +1,6 @@
+{
+  "name": "J.",
+  "description": "J. — Premier Talent and CV matching platform with intelligent parsing, candidate & employer dashboards, real-time compatibility analytics, and an integrated Career Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
